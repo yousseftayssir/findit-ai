@@ -1,7 +1,10 @@
 fastapi
 uvicorn
 sentence-transformers
-scikit-learn
 numpy
-torch
 transformers
+torch
+deep-translator
+langdetect
+scikit-learn
+pyspellchecker
